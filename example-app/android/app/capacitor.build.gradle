@@ -10,7 +10,6 @@ android {
 dependencies {
     implementation project(':capacitor-splash-screen')
     implementation project(':capgo-capacitor-launch-navigator')
-    implementation project(':capgo-capacitor-updater')
 
 }
 

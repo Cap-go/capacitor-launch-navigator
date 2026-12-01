@@ -13,8 +13,7 @@ let package = Package(
     dependencies: [
         .package(name: "capacitor-ios", path: "../../../node_modules/@capacitor/ios"),
         .package(name: "CapacitorSplashScreen", path: "../../../node_modules/.bun/@capacitor+splash-screen@9.0.2+2e013bd82127cb03/node_modules/@capacitor/splash-screen"),
-        .package(name: "CapgoCapacitorLaunchNavigator", path: "../../../node_modules/.bun/@capgo+capacitor-launch-navigator@file+..+ae87496d15aada87/node_modules/@capgo/capacitor-launch-navigator"),
-        .package(name: "CapgoCapacitorUpdater", path: "../../../node_modules/.bun/@capgo+capacitor-updater@8.54.2+2e013bd82127cb03/node_modules/@capgo/capacitor-updater")
+        .package(name: "CapgoCapacitorLaunchNavigator", path: "../../../node_modules/.bun/@capgo+capacitor-launch-navigator@file+..+ae87496d15aada87/node_modules/@capgo/capacitor-launch-navigator")
     ],
     targets: [
         .target(
@@ -22,8 +21,7 @@ let package = Package(
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor-ios"),
                 .product(name: "CapacitorSplashScreen", package: "CapacitorSplashScreen"),
-                .product(name: "CapgoCapacitorLaunchNavigator", package: "CapgoCapacitorLaunchNavigator"),
-                .product(name: "CapgoCapacitorUpdater", package: "CapgoCapacitorUpdater")
+                .product(name: "CapgoCapacitorLaunchNavigator", package: "CapgoCapacitorLaunchNavigator")
             ]
         )
     ]
